@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: light;
+}
+
+.sidebar-scrollable::-webkit-scrollbar {
+  display: none;
+}
+
+.sidebar-scrollable {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img,
+svg,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 15px;
+  }
+}
+
+.receipt-paper {
+  background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.02) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    font-size: 12px;
+  }
+
+  aside,
+  header,
+  .print-hidden,
+  button,
+  input,
+  select {
+    display: none !important;
+  }
+
+  main {
+    padding: 20px !important;
+  }
+
+  .space-y-5,
+  .space-y-4 {
+    gap: 16px !important;
+  }
+
+  .rounded-3xl,
+  .rounded-2xl {
+    border-radius: 0 !important;
+  }
+
+  .shadow-sm,
+  .shadow-xl {
+    box-shadow: none !important;
+  }
+
+  .bg-slate-50 {
+    background: transparent !important;
+  }
+
+  .border {
+    border-color: #e2e8f0 !important;
+  }
+
+  .text-white {
+    color: #0f172a !important;
+  }
+
+  .text-cyan-300,
+  .text-cyan-600,
+  .text-cyan-700 {
+    color: #0f172a !important;
+  }
+
+  .receipt-print-area {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto;
+    max-width: 360px;
+    padding: 0;
+  }
+
+  .receipt-paper {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0;
+  }
+}

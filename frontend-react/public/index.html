@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta
+      name="description"
+      content="PharmaSys modern pharmacy management frontend for transactions, inventory, and role-based authentication."
+    />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
+    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              pharma: {
+                50: '#f0fdfa',
+                100: '#ccfbf1',
+                500: '#14b8a6',
+                700: '#0f766e',
+                900: '#134e4a'
+              }
+            },
+            borderRadius: {
+              '4xl': '2rem'
+            },
+            boxShadow: {
+              soft: '0 25px 60px rgba(15, 23, 42, 0.08)'
+            }
+          }
+        }
+      };
+    </script>
+    <title>PharmaSys</title>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run PharmaSys.</noscript>
+    <div id="root"></div>
+  </body>
+</html>
